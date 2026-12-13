@@ -4,8 +4,8 @@
 
 ### El remoto canónico es el Gitea del homelab
 
-- **Remote canónico**: `http://100.109.222.14:3005/jordan/golang_projects.git` — la instancia de Gitea self-hosted que corre en el nodo `homelab-dell`. Es **público** y se alcanza **solo por la tailnet** (Tailscale). La UI está en `http://100.109.222.14:3005/jordan/golang_projects`.
-- **GitHub es el origen histórico, ya no la fuente de verdad**: `github.com/jordanlanch/golang_projects` es la copia original de la que salió todo. La migración fue una **copia**: en GitHub no se borró, no se archivó y no se deshabilitó nada.
+- **Repo oficial**: `http://100.109.222.14:3005/jordan/golang_projects.git` — la instancia de Gitea self-hosted que corre en el nodo `homelab-dell`. Es **público** y se alcanza **solo por la tailnet** (Tailscale). La UI está en `http://100.109.222.14:3005/jordan/golang_projects`. **Todo el trabajo vive acá**: ramas, PRs, issues y pushes.
+- **GitHub es el origen histórico y ya no se usa**: `github.com/jordanlanch/golang_projects` es la copia original de la que salió todo. La migración fue una **copia**: en GitHub no se borró, no se archivó y no se deshabilitó nada, pero **no se le pushea más** y puede estar desactualizado.
 - **La migración fue un espejo** (`git clone --mirror` + `git push --mirror`): la historia, las ramas y los tags son idénticos a los de GitHub. Lo que se escriba desde ahora es historia nueva, encima de esa historia compartida.
 
 ### Credenciales: las escribe el script de provisión, no a mano
